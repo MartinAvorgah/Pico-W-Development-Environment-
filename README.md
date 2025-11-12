@@ -12,7 +12,8 @@ My personal Raspberry Pi Pico W learning and experimentation workspace using Doc
 
 1. Clone this repository:
 ```bash
-   git clone https://github.com/yourusername/pico-learning.git
+   mkdir pico-learning
+   git clone https://github.com/MartinAvorgah/Pico-W-Development-Environment-.git
    cd pico-learning
 ```
 
@@ -39,7 +40,7 @@ bfm build        # Just build
 bfm flash        # Just flash (Pico in bootloader mode)
 bfm monitor      # Just monitor (Ctrl+C to exit)
 ```
-These are custom commands I created using a script file to help me with commands. Instead of the long default ones. 
+These are custom commands I created using a script file to help me with commands, instead of the long default ones. 
 You can find the script in build-flash-monitor.sh
 
 ## Projects
