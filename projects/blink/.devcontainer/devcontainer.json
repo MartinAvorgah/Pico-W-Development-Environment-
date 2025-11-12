@@ -1,0 +1,21 @@
+{
+    "name": "Pico Development",
+    "image": "pico-dev",
+    "workspaceFolder": "/project",
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/project,type=bind"
+    ],
+    "runArgs": [
+        "--privileged",
+        "-v",
+        "/dev:/dev"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools"
+            ]
+        }
+    }
+}
